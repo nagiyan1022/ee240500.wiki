@@ -16,5 +16,9 @@
 
 **•Web framework**
 
+Web應用框架（Web application framework）是一種電腦軟體框架，用來支援動態網站、網絡應用程式及網路服務的開發。這種框架有助於減輕網頁開發時共通性活動的工作負荷，例如許多框架提供資料庫存取介面、標準樣板以及會話管理等，可提昇程式碼的可再用性。
+
+**Related parts of our lab**
+我們需要在板子上安裝httpd server來讀取加速計的資料,此跟Web framework有關聯
 
 
