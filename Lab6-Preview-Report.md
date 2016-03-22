@@ -12,5 +12,7 @@ BusyBox 是一個遵循GPL協議、以自由軟體形式發行的應用程式。
 
 **•Related part of the lab　**
 
+本次LAB需要利用Yocto來製作rootfs
+
 **•Questions about the lab and the topic　**
 
